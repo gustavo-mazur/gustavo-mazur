@@ -1,50 +1,42 @@
-<div align="center">
-  <a href="https://github.com/GUSTAVOHOOO">
-  <img height="200em" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExajFwb25lMWo2MWJvNnRscTR3MHF0ZHJ4bzBkN3V2NjFvdHFjaGh2eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggACpCjoMAgT37/giphy.gif"/>
-  </a>
-</div>
+# Gustavo Mazur
 
-# 👋 Olá, eu sou o Gustavo Mazur!
+Dev full-stack que trabalha com agentes de IA e sistemas multiagente. Cofundador da [TraceFarm](https://tracefarm.com.br) e estudante de Ciência da Computação na UTFPR Santa Helena, onde presido o Centro Acadêmico.
 
-Sou um estudante de computação apaixonado pela forma como a tecnologia molda nosso mundo. Atualmente, estou cursando na **Universidade Tecnológica Federal do Paraná (UTFPR)**, onde mergulho em diversas áreas do conhecimento.
-
-Minha principal área de interesse é a intersecção entre o código e o design, com um foco especial no **Desenvolvimento Front-End** e na criação de interfaces que sejam ao mesmo tempo bonitas e intuitivas. Adoro dar vida a ideias usando ferramentas de design e transformá-las em experiências digitais interativas.
-
-🔭 Meu grande sonho e o que mais me move é a **Computação Quântica**. Embora seja um campo complexo e futurista, é a área que mais desperta minha curiosidade e para a qual pretendo direcionar minha carreira e estudos.
+[LinkedIn](https://www.linkedin.com/in/gustavo-mazur-a55863325/) · [TraceFarm](https://tracefarm.com.br) · 🇺🇸 [English version](README.en.md)
 
 ---
 
-### 🛠️ Minhas Ferramentas e Tecnologias
+## TraceFarm, meu projeto principal
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,react,python,java,c,figma,photoshop,canva,git" />
-  </a>
-</p>
+A TraceFarm é uma plataforma de rastreabilidade para o agro. Ela registra o caminho do mel do apiário até o pote, com origem, lote, processamento e documentos numa trilha verificável. O produtor registra a colheita pelo WhatsApp e o consumidor confere a origem por um QR code no rótulo.
 
----
+Venceu o Hackathon Fruit Cultura 2025 (Coopavel) e está em piloto com uma cooperativa de apicultores do oeste do Paraná. O código é privado. → [tracefarm.com.br](https://tracefarm.com.br)
 
-### 🔥 Minhas Estatísticas no GitHub
+## Projetos em destaque
 
-<p align="center">
-  <a href="https://github.com/GUSTAVOHOOO">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=GUSTAVOHOOO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GUSTAVOHOOO&layout=compact&langs_count=8&theme=tokyonight"/>
-  </a>
-</p>
+| Projeto | O que é | Stack |
+|---|---|---|
+| **[clipes](https://github.com/gustavo-mazur/clipes)** | Gerador open source de cortes de lives, com transcrição local, legendas e editor. Desenvolvimento ativo e aberto a contribuições. | Rust · Tauri · TypeScript · Python |
+| **[ecommerce-eletronicos](https://github.com/gustavo-mazur/ecommerce-eletronicos)** | Loja completa feita como projeto de disciplina. O front-end foi construído com **orquestração multiagente**: um coordenador divide o trabalho e workers implementam em loops de verificação (tipos, testes, E2E com acessibilidade, Lighthouse), com curadoria humana das regras. Back-end por [Caio Macedo](https://github.com/maiocacedo). | Next.js · NestJS · PostgreSQL · OpenAPI |
+| **[WhiteRoom](https://github.com/gustavo-mazur/WhiteRoom)** | Portfólio 3D em forma de galeria de arte, com mini-mundos low-poly. [Ver ao vivo](https://gustavo-mazur.github.io/WhiteRoom/) | Astro · Three.js |
+| **[Cavaleiro dos Circuitos](https://github.com/maiocacedo/ProjetoIntegradorI)** | Jogo de plataforma que ensina portas lógicas com as ações do jogador. Idealizei o projeto, coordenei o time, fiz o game design e as fases, e escrevi o artigo apresentado no Latin.Science 2026 (23º Latinoware). | Godot |
+| **[pesquisa-e-ordenacao](https://github.com/gustavo-mazur/pesquisa-e-ordenacao)** | Benchmark reprodutível de algoritmos de ordenação em Go, com dois artigos SBC (Shell Sort foi até 12.657× mais rápido que o Bubble Sort com 750 mil elementos), e um estudo sobre o Grey Wolf Optimizer. | Go · LaTeX |
 
----
+## Agentes de IA
 
-### 🌐 Conecte-se Comigo
+Construo sistemas em que vários agentes trabalham juntos: orquestração de agentes, agentes sempre ligados (*always-on*) e loops de auto-melhoria com verificação automática e curadoria humana. O exemplo mais completo está no [ecommerce-eletronicos](https://github.com/gustavo-mazur/ecommerce-eletronicos).
 
-<p align="center">
-<a href="https://www.linkedin.com/in/gustavo-mazur-a55863325/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://www.instagram.com/gusta_mazur/" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-<a href="mailto:seu-email-aqui@exemplo.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-</p>
+Também mantenho a [sbc-article-skill](https://github.com/gustavo-mazur/sbc-article-skill), uma skill para escrever artigos acadêmicos no padrão SBC.
+
+## Acadêmico
+
+- **Voz Ativa:** app de chamados urbanos para Santa Helena, com registro de programa de computador no INPI (titular: UTFPR). Fui tech lead.
+- **Artigo:** "Cavaleiro dos Circuitos: Avaliação Encarnada de Portas Lógicas em um Jogo de Plataforma Livre", Latin.Science 2026.
+- **Eventos:** organizei a [Setac² 2026](https://setac2-2026.vercel.app) e idealizei o HackYara 2026.
+- **Hackathons:** 1º no Fruit Cultura 2025 (Coopavel), 2º no hackaTuor e 3º no Hub One.
+
+## Stack do dia a dia
+
+**Linguagens:** TypeScript · Python · Rust · Go · SQL
+**Web e dados:** Next.js · React · NestJS · PostgreSQL
+**IA e ferramentas:** Claude Code · orquestração multiagente · Docker · GitHub Actions
