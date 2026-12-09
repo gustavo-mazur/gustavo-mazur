@@ -2,7 +2,7 @@
 
 Full-stack developer working with AI agents and multi-agent systems. Co-founder of [TraceFarm](https://tracefarm.com.br) and Computer Science student at UTFPR (Federal University of Technology – Paraná, Brazil), where I chair the student union.
 
-[LinkedIn](https://www.linkedin.com/in/gustavo-mazur-a55863325/) · [TraceFarm](https://tracefarm.com.br) · 🇧🇷 [Versão em português](README.md)
+[LinkedIn](https://www.linkedin.com/in/gustavo-mazur/) · [Email](mailto:gustavomazur7475@gmail.com) · [TraceFarm](https://tracefarm.com.br) · 🇧🇷 [Versão em português](README.md)
 
 ---
 
