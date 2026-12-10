@@ -2,7 +2,7 @@
 
 Dev full-stack que trabalha com agentes de IA e sistemas multiagente. Cofundador da [TraceFarm](https://tracefarm.com.br) e estudante de Ciência da Computação na UTFPR Santa Helena, onde presido o Centro Acadêmico.
 
-[LinkedIn](https://www.linkedin.com/in/gustavo-mazur/) · [E-mail](mailto:gustavomazur7475@gmail.com) · [TraceFarm](https://tracefarm.com.br) · 🇺🇸 [English version](README.en.md)
+[LinkedIn](https://www.linkedin.com/in/gustavo-mazur-a55863325/) · [E-mail](mailto:gustavomazur7475@gmail.com) · [TraceFarm](https://tracefarm.com.br) · 🇺🇸 [English version](README.en.md)
 
 ---
 
